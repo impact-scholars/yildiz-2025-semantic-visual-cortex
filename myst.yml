@@ -1,0 +1,54 @@
+version: 1
+
+# Converted from Zenodo record 15315748 (https://zenodo.org/records/15315748).
+project:
+  id: isp-yildiz-2025-semantic-visual-cortex
+  title: "Representation of Semantic Encoding in Low and Intermediate Level Visual Regions"
+  doi: 10.5281/zenodo.15315748
+  date: 2025-04-28
+  authors:
+  - name:
+      given: "Umur"
+      family: "Yildiz"
+    affiliations:
+    - "Cognitive Computational Neuroscience Lab, Bilkent University"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Anna"
+      family: "Kelbakh"
+    affiliations:
+    - "Division of Psychology and Language Sciences, University College London"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Berk"
+      family: "Yuce"
+    affiliations:
+    - "Department of Neuroscience, Bilkent University"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Tonghe"
+      family: "Zhuang"
+    affiliations:
+    - "Computational Cognitive Neuroscience and Quantitative Psychiatry Justus-Liebig-Universität Gießen"
+    # roles: from the CRediT sheet
+  keywords:
+  - "fMRI"
+  - "RSA"
+  - "MDMR"
+  - "Visual Cortex"
+  - "Semantic Categories"
+  github: https://github.com/impact-scholars/yildiz-2025-semantic-visual-cortex
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/3DyoGHaCn8M?feature=shared
+  - file: "ISP2025-ImpactfulScholars-Code.7z"
+    title: Code
+  options:
+    youtube: https://youtu.be/3DyoGHaCn8M?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
