@@ -1,36 +1,35 @@
 version: 1
 
-# Converted from Zenodo record 15315748 (https://zenodo.org/records/15315748).
+# Converted from Zenodo record 15315748 (https://zenodo.org/records/15315748): manuscript PDF,
+# public summary, contributors sheet, figure and code.
 project:
   id: isp-yildiz-2025-semantic-visual-cortex
   title: "Representation of Semantic Encoding in Low and Intermediate Level Visual Regions"
   doi: 10.5281/zenodo.15315748
   date: 2025-04-28
   authors:
-  - name:
-      given: "Umur"
-      family: "Yildiz"
+  - name: Umur Yıldız
+    orcid: 0009-0005-3224-1428
+    email: umuryildiz_@outlook.com
+    corresponding: true
     affiliations:
-    - "Cognitive Computational Neuroscience Lab, Bilkent University"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Anna"
-      family: "Kelbakh"
+    - Cognitive Computational Neuroscience Lab, Bilkent University
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Anna Kelbakh
+    orcid: 0009-0007-4285-8979
     affiliations:
-    - "Division of Psychology and Language Sciences, University College London"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Berk"
-      family: "Yuce"
+    - Division of Psychology and Language Sciences, University College London
+    roles: [Conceptualization, Methodology, Writing - review & editing]
+  - name: Berk Yüce
+    orcid: 0009-0009-7108-8322
     affiliations:
-    - "Department of Neuroscience, Bilkent University"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Tonghe"
-      family: "Zhuang"
+    - Department of Neuroscience, Bilkent University
+    roles: [Conceptualization, Methodology, Visualization, Writing - review & editing]
+  - name: Tonghe Zhuang
+    orcid: 0000-0002-7876-4962
     affiliations:
-    - "Computational Cognitive Neuroscience and Quantitative Psychiatry Justus-Liebig-Universität Gießen"
-    # roles: from the CRediT sheet
+    - Computational Cognitive Neuroscience and Quantitative Psychiatry Justus-Liebig-Universität Gießen
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
   keywords:
   - "fMRI"
   - "RSA"
