@@ -1,33 +1,52 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15315748 (https://zenodo.org/records/15315748): manuscript PDF,
+# public summary, contributors sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-yildiz-2025-semantic-visual-cortex
+  title: "Representation of Semantic Encoding in Low and Intermediate Level Visual Regions"
+  doi: 10.5281/zenodo.15315748
+  date: 2025-04-28
+  authors:
+  - name: Umur Yıldız
+    orcid: 0009-0005-3224-1428
+    email: umuryildiz_@outlook.com
+    corresponding: true
+    affiliations:
+    - Cognitive Computational Neuroscience Lab, Bilkent University
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Anna Kelbakh
+    orcid: 0009-0007-4285-8979
+    affiliations:
+    - Division of Psychology and Language Sciences, University College London
+    roles: [Conceptualization, Methodology, Writing - review & editing]
+  - name: Berk Yüce
+    orcid: 0009-0009-7108-8322
+    affiliations:
+    - Department of Neuroscience, Bilkent University
+    roles: [Conceptualization, Methodology, Visualization, Writing - review & editing]
+  - name: Tonghe Zhuang
+    orcid: 0000-0002-7876-4962
+    affiliations:
+    - Computational Cognitive Neuroscience and Quantitative Psychiatry Justus-Liebig-Universität Gießen
+    roles: [Conceptualization, Data curation, Formal analysis, Methodology, Project administration, Software, Validation, Visualization, Writing - original draft, Writing - review & editing]
+  keywords:
+  - "fMRI"
+  - "RSA"
+  - "MDMR"
+  - "Visual Cortex"
+  - "Semantic Categories"
   github: https://github.com/impact-scholars/yildiz-2025-semantic-visual-cortex
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/3DyoGHaCn8M?feature=shared
+  - file: "ISP2025-ImpactfulScholars-Code.7z"
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/3DyoGHaCn8M?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
