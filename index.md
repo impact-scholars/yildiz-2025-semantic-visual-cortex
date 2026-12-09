@@ -14,6 +14,10 @@ data_availability: |
   The fMRI data used in this study are publicly available from the {cite:t}`kay2008` publication. The code developed for analyses mentioned in the paper is publicly available on GitHub at <https://github.com/UYildiz12/IS_Semcat>.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15315748>.
+:::
+
 # Introduction
 
 The ability to rapidly categorize objects is a cornerstone of visual perception and cognition, enabling us to interact with the world efficiently. A long‐standing debate within the field of visual neuroscience centers on the neural locus of semantic category representations. Some theories propose that these representations are primarily localized in higher‐level cognitive areas, such as the prefrontal cortex [@freedman2001], while others suggest that categorical information may emerge earlier in the visual processing stream [@long2018].
